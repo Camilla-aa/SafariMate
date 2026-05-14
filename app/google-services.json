@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "414358882138",
+    "project_id": "safarimate-a6d56",
+    "storage_bucket": "safarimate-a6d56.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:414358882138:android:c3c2e3ed5fcee456ce1563",
+        "android_client_info": {
+          "package_name": "com.milla.safarimate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLvDKurtJkxcsmPap5EhcyCcaKBQgQQCk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
